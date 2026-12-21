@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-roxo: #3b1d8f;
+  --color-roxo-claro: #6d28d9;
+  --color-rosa: #ec2c7a;
+  --color-azul: #2563eb;
+  --color-fundo: #faf9fc;
+  --color-tinta: #1c1830;
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-fundo);
+  color: var(--color-tinta);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+input,
+select,
+textarea {
+  font-size: 16px;
+}
